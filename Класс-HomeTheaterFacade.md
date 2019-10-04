@@ -2,7 +2,7 @@
 
 Главный файл Паттерна Фасад.
 Содержит следующие методы:
-* WatchMovie()
+* [WatchMovie()](#watchMovie)
 * endMovie()
 * listenToCd()
 * endCd()
@@ -101,7 +101,7 @@
 >     this->popper = popper;
 > }
 
-> # void HomeTheaterFacade::watchMovie(QString movie) {
+> # void HomeTheaterFacade::##watchMovie(QString movie) {
 
 >     cout << "Get ready to watch a movie..." << endl;
 >     popper->on();
