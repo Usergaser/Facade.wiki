@@ -2,7 +2,7 @@
 
 Главный файл Паттерна Фасад.
 Содержит следующие методы:
-* [WatchMovie()](#watchMovie)
+* [WatchMovie()](##watchMovie)
 * endMovie()
 * listenToCd()
 * endCd()
